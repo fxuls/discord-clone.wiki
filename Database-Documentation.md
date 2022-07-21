@@ -48,3 +48,19 @@
 * **`server_id`** INTEGER, NOT NULL, FK `servers.id`
 * **`permission_id`** INTEGER, NOT NULL, DEFAULT `server_permissions.id` WHERE `server_permission` = "member"
 
+## `channels`
+* **`id`** INTEGER, PK
+* **`server_id`** INTEGER, NOT NULL, FK `servers.id`
+* **`name`** VARCHAR(40), NOT NULL
+
+## `direct_messages`
+* **`id`** INTEGER, PK
+* **`direct_message_chat_id`** INTEGER, NOT NULL, FK `direct_message_chats.id`
+* **`text`** VARCHAR(800)
+* **`image_id`** INTEGER, FK `images.id`
+
+## `server_messages`
+* **`id`** INTEGER, PK
+* **`server_id`** INTEGER, NOT NULL, FK `servers.id`
+* **`text`** VARCHAR(800)
+* **`image_id`** INTEGER, FK, `images.id`

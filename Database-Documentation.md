@@ -3,8 +3,9 @@
 ## `statuses`
 * **`id`** INTEGER, PK
 * **`status`** VARCHAR(15) NOT NULL, UNIQUE
+* **`color`** VARCHAR(10)
 
-> `status` values: default, busy, idle, offline
+> `status` values: unset, busy, idle, offline
 
 ## `images`
 * **`id`** INTEGER, PK

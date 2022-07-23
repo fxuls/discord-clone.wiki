@@ -13,6 +13,7 @@
 ## `users`
 * **`id`** INTEGER, PK
 * **`username`** VARCHAR(28), NOT NULL, UNIQUE _(example: username#1234)_
+* **`hashed_password`** VARCHAR(255), NOT NULL
 * **`bio`** VARCHAR(320)
 * **`status_id`** INTEGER, NOT NULL, FK `statuses.id`, DEFAULT `statuses.id` WHERE `status` = "default"
 * **`banner_color`** VARCHAR(10) _(example: #C45D43)_

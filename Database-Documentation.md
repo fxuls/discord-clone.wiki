@@ -3,7 +3,6 @@
 ## `statuses`
 * **`id`** INTEGER, PK
 * **`status`** VARCHAR(15) NOT NULL, UNIQUE
-* **`color`** VARCHAR(10)
 
 > `status` values: unset, busy, idle, offline
 

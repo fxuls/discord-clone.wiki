@@ -30,7 +30,7 @@
 * **`user_two_id`** INTEGER, NOT NULL, FK `users.id`
 
 ## `servers`
-* **`id`** INTEGER, PK**
+* **`id`** INTEGER, PK
 * **`owner_id`** INTEGER, NOT NULL, FK `users.id`
 * **`name`** VARCHAR(40), NOT NULL
 * **`invite_url`** VARCHAR(120)

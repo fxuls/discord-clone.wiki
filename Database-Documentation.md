@@ -4,7 +4,7 @@
 * **`id`** INTEGER, PK
 * **`status`** VARCHAR(15) NOT NULL, UNIQUE
 
-> `status` values: unset, busy, idle, offline
+> `status` values: default, busy, idle, offline
 
 ## `images`
 * **`id`** INTEGER, PK

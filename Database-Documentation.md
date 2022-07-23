@@ -21,8 +21,8 @@
 
 ## `friend_requests`
 * **`id`** INTEGER, PK
-* **`initiating_user_id`** INTEGER, NOT NULL, FK `users.id`
-* **`recipient_user_id`** INTEGER, NOT NULL, FK `users.id`
+* **`sending_user_id`** INTEGER, NOT NULL, FK `users.id`
+* **`receiving_user_id`** INTEGER, NOT NULL, FK `users.id`
 
 ## `direct_message_chats`
 * **`id`** INTEGER, PK

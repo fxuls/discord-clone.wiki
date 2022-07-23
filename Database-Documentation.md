@@ -19,11 +19,10 @@
 * **`banner_color`** VARCHAR(10) _(example: #C45D43)_
 * **`profile_image_id`** INTEGER, FK `images.id`
 
-## `friends`
+## `friend_requests`
 * **`id`** INTEGER, PK
 * **`initiating_user_id`** INTEGER, NOT NULL, FK `users.id`
 * **`recipient_user_id`** INTEGER, NOT NULL, FK `users.id`
-* **`pending`** BOOLEAN, NOT NULL, DEFAULT true
 
 ## `direct_message_chats`
 * **`id`** INTEGER, PK

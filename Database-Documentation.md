@@ -8,7 +8,7 @@
 
 ## `images`
 * **`id`** INTEGER, PK
-* **`url`** VARCHAR(120), UNIQUE
+* **`url`** VARCHAR(120), NOT NULL, UNIQUE
 
 ## `users`
 * **`id`** INTEGER, PK

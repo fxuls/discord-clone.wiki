@@ -64,5 +64,6 @@
 ## `server_messages`
 * **`id`** INTEGER, PK
 * **`server_id`** INTEGER, NOT NULL, FK `servers.id`
+* **`channel_id`** INTEGER, NOT NULL, FK `channels.id`
 * **`text`** VARCHAR(800)
 * **`image_id`** INTEGER, FK, `images.id`

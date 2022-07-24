@@ -37,11 +37,12 @@
 * **`server_image_id`** INTEGER, FK `images.id`
 * **`public`** BOOLEAN, NOT NULL, DEFAULT TRUE
 
-## `server_member_permissions`
+## `server_permissions`
 * **`id`** INTEGER, PK
-* **`server_permission`** VARCHAR(15), NOT NULL, UNIQUE
+* **`name`** VARCHAR(15), NOT NULL, UNIQUE
+* **`permission`** INTEGER, NOT NULL, UNIQUE
 
-> `server_permission` values: member, moderator, admin, banned
+> `server_permission` values: banned, member, moderator, admin
 
 ## `server_members`
 * **`id`** INTEGER, PK

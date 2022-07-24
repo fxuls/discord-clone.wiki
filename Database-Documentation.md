@@ -41,7 +41,7 @@
 * **`id`** INTEGER, PK
 * **`server_permission`** VARCHAR(15), NOT NULL, UNIQUE
 
-> `server_permission` values: admin, moderator, member, banned
+> `server_permission` values: member, moderator, admin, banned
 
 ## `server_members`
 * **`id`** INTEGER, PK

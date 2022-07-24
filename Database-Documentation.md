@@ -35,6 +35,7 @@
 * **`name`** VARCHAR(40), NOT NULL
 * **`invite_url`** VARCHAR(120)
 * **`server_image_id`** INTEGER, FK `images.id`
+* **`public`** BOOLEAN, NOT NULL, DEFAULT TRUE
 
 ## `server_member_permissions`
 * **`id`** INTEGER, PK

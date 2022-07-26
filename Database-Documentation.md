@@ -24,6 +24,11 @@
 * **`sending_user_id`** INTEGER, NOT NULL, FK `users.id`
 * **`receiving_user_id`** INTEGER, NOT NULL, FK `users.id`
 
+## `friend`
+* **`id`** INTEGER, PK
+* **`sending_user_id`** INTEGER, NOT NULL, FK `users.id`
+* **`receiving_user_id`** INTEGER, NOT NULL, FK `users.id`
+
 ## `direct_message_chats`
 * **`id`** INTEGER, PK
 * **`user_one_id`** INTEGER, NOT NULL, FK `users.id`
